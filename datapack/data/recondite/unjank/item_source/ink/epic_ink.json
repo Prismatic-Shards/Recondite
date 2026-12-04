@@ -1,0 +1,8 @@
+{
+  "type": "unjank:loot",
+  "loot": "recondite:item/ink/epic_ink",
+  "after": {
+    "items": "minecraft:resin_clump"
+  }
+  
+}

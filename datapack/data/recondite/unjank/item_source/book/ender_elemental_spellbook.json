@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "recondite:item/books/ender_elemental_spellbook",
+  "after": {
+    "items": "minecraft:mace"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "icon": {
+    "id": "minecraft:ink_sac",
+    "components": {
+      "minecraft:item_model": "recondite:common_ink"
+    }
+  },
+  "title": "Recondite",
+  "items": [
+    "recondite:arcane_workbench",
+    "recondite:magma_crown",
+    "recondite:thorn_ring",
+    "recondite:book/ender_elemental_spellbook",
+    "recondite:book/fire_elemental_spellbook",
+    "recondite:book/fire_elemental_spellbook_ii",
+    "recondite:book/fire_elemental_spellbook_iii",
+    "recondite:book/fire_elemental_spellbook_iv",
+    "recondite:book/fire_elemental_spellbook_v",
+    "recondite:book/ice_elemental_spellbook",
+    "recondite:book/lightning_elemental_spellbook",
+    "recondite:book/lightning_elemental_spellbook_ii",
+    "recondite:ink/common_ink",
+    "recondite:ink/uncommon_ink",
+    "recondite:ink/rare_ink",
+    "recondite:ink/epic_ink",
+    "recondite:ink/legendary_ink"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "recondite:block/arcane_workbench",
+  "after": {
+    "items": "minecraft:stonecutter"
+  }
+}

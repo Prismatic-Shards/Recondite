@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "recondite:item/books/lightning_elemental_spellbook_tier2",
+  "after": {
+    "items": "minecraft:mace"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "recondite:item/books/ice_elemental_spellbook",
+  "after": {
+    "items": "minecraft:mace"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "recondite:ink/common_ink",
+    "recondite:ink/uncommon_ink",
+    "recondite:ink/rare_ink",
+    "recondite:ink/epic_ink",
+    "recondite:ink/legendary_ink"
+  ]
+}
