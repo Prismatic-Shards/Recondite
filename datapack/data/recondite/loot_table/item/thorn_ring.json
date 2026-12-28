@@ -41,7 +41,7 @@
                   "",
                   {
                     "translate": "item.recondite.thorn_ring.description.2",
-                    "fallback": "30% Damage increase for Ice Spells",
+                    "fallback": "30%% Damage increase for Ice Spells",
                     "color": "#5454fc",
                     "italic": false
                   }

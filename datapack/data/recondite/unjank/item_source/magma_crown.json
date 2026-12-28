@@ -1,4 +1,7 @@
 {
   "type": "unjank:loot",
-  "loot": "recondite:item/magma_crown"
+  "loot": "recondite:item/magma_crown",
+  "after": {
+    "items": "minecraft:netherite_boots"
+  }
 }

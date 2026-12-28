@@ -152,7 +152,7 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "recondite:item/books/lightning_elemental_spellbook"
+          "value": "recondite:item/spellbook/lightning/1"
         }
       ]
     }

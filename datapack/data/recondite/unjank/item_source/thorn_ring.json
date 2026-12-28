@@ -1,4 +1,7 @@
 {
   "type": "unjank:loot",
-  "loot": "recondite:item/thorn_ring"
+  "loot": "recondite:item/thorn_ring",
+  "after": {
+    "items": "minecraft:totem_of_undying"
+  }
 }

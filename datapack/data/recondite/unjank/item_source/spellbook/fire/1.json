@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "recondite:item/spellbook/fire/1",
+  "after": {
+    "items": "minecraft:mace"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "recondite:item/rare_ink"
+    "model": "recondite:item/ink/rare_ink"
   }
 }

@@ -5,7 +5,7 @@
     "item.snowgrave_sfx": {
     "sounds": ["recondite:item/snowgrave_sfx"]
   },
-    "item.thornring_craft": {
-    "sounds": ["recondite:item/thornring_craft"]
+    "item.thorn_ring_craft": {
+    "sounds": ["recondite:item/thorn_ring_craft"]
   }
 }

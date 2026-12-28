@@ -1,0 +1,9 @@
+scoreboard players add @s recondite.flame_volley.user 1
+execute as @s[scores={recondite.flame_volley.user=4}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=8}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=12}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=16}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=20}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=24}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=28}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/flame_volley
+execute as @s[scores={recondite.flame_volley.user=28}] run function recondite:item/spellbook/fire/abilities/flame_volley/2/end

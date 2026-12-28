@@ -6,7 +6,7 @@ issueTrackerURL = "http://discord.prismaticshards.xyz"
 
 [[mods]]
 modId = "recondite"
-version = "0.1.0"
+version = "0.2.1"
 displayName = "Recondite"
 displayURL = "https://modrinth.com/datapack/recondite"
 description = '''Adds elemental spellbooks that 
@@ -26,6 +26,6 @@ side = "BOTH"
 [[dependencies.recondite]]
 modId = "minecraft"
 mandatory = true
-versionRange = "[1.21.11,26.3]"
+versionRange = "[26.3,26.4]"
 ordering = "NONE"
 side = "BOTH"
