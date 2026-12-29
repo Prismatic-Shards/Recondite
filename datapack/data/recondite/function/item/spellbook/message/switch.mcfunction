@@ -1,1 +1,1 @@
-$title @s actionbar [{"fallback":"Spell is now","translate":"message.recondite.spell_selection"}," ",{"color":$(color),"fallback":"$(fallback)","translate":"item.recondite.$(spellbook)_elemental_spellbook.$(ability)","font": $(font)}]
+$title @s actionbar [{"fallback":"Spell is now","translate":"message.recondite.spellbook.select"}," ",{"color":$(color),"fallback":"$(fallback)","translate":"ability.recondite.$(ability)","font": $(font)}]

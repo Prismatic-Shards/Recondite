@@ -6,7 +6,7 @@ issueTrackerURL = "http://discord.prismaticshards.xyz"
 
 [[mods]]
 modId = "recondite"
-version = "0.2.1"
+version = "0.3.0"
 displayName = "Recondite"
 displayURL = "https://modrinth.com/datapack/recondite"
 description = '''Adds elemental spellbooks that 

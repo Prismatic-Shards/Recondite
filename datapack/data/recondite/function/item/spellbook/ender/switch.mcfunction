@@ -11,12 +11,12 @@ function recondite:item/spellbook/ender/switch_limit with storage recondite:temp
 
 ## Magic Missile
 execute if predicate recondite:item/spell/ender/magic_missile run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Magic Missile", "spellbook":"ender", ability: "magic_missile", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Magic Missile", ability: "magic_missile", font: "minecraft:default"}
 
 ## Teleport
 execute if predicate recondite:item/spell/ender/teleport run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Teleport", "spellbook":"ender", ability: "teleport", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Teleport", ability: "teleport", font: "minecraft:default"}
 
 ## Microgravity
 execute if predicate recondite:item/spell/ender/microgravity run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Microgravity", "spellbook":"ender", ability: "microgravity", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Microgravity", ability: "microgravity", font: "minecraft:default"}

@@ -11,12 +11,12 @@ function recondite:item/spellbook/lightning/switch_limit with storage recondite:
 
 ## Lightning Strike
 execute if predicate recondite:item/spell/lightning/lightning run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Lightning Strike", "spellbook":"lightning", ability: "lightning_strike", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Lightning Strike", ability: "lightning_strike", font: "minecraft:default"}
 
 ## Discharge
 execute if predicate recondite:item/spell/lightning/discharge run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Discharge", "spellbook":"lightning", ability: "discharge", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Discharge", ability: "discharge", font: "minecraft:default"}
 
 ## Discharge
 execute if predicate recondite:item/spell/lightning/electrostatic_charge run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Electrostatic Charge", "spellbook":"lightning", ability: "electrostatic_charge", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Electrostatic Charge", "spellbook":"lightning", ability: "electrostatic_charge", font: "minecraft:default"}

@@ -13,16 +13,16 @@ function recondite:item/spellbook/ice/switch_limit with storage recondite:temp s
 
 ## Icicle
 execute if predicate recondite:item/spell/ice/icicle run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Icicle", "spellbook":"ice", ability: "icicle", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Icicle", ability: "icicle", font: "minecraft:default"}
 
 ## Frostbite
 execute if predicate recondite:item/spell/ice/frostbite run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Frostbite", "spellbook":"ice", ability: "frostbite", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Frostbite", ability: "frostbite", font: "minecraft:default"}
 
 ## Ice Shock
 execute if predicate recondite:item/spell/ice/ice_shock run \
-function recondite:item/spellbook/message/switch {color:"yellow", "fallback":"Ice Shock", "spellbook":"ice", ability: "ice_shock", font: "minecraft:default"}
+function recondite:item/spellbook/message/switch {color:"yellow", fallback:"Ice Shock", ability: "ice_shock", font: "minecraft:default"}
 
 ## Snowgrave
 #execute if predicate recondite:item/spell/ice/snowgrave run \
-function recondite:item/spellbook/message/switch {color:"white", "fallback":"Snowgrave", "spellbook":"ice", ability: "snowgrave", font: "recondite:tooltip"}
+function recondite:item/spellbook/message/switch {color:"white", fallback:"Snowgrave", ability: "snowgrave", font: "recondite:tooltip"}

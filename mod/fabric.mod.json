@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "recondite",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "name": "Recondite",
   "description": "Adds elemental spellbooks that are able to found and crafted in new structures.",
   "authors": ["Alligator"],
