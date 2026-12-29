@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spellbook_tier",
+          "test": 1
+        },
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spell/cooldown/ender/magic_missile/main",
+          "test": {
+            "min": "recondite:spell/cooldown/ender/magic_missile/1"
+          }
+        }
+      ]
+    }
+  ]
+}

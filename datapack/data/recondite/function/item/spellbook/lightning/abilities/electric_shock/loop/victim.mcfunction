@@ -1,1 +1,0 @@
-function recondite:item/spellbook/lightning/abilities/electric_shock/victim

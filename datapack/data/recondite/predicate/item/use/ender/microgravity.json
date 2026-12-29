@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:inverted",
+      "term": "recondite:is_sneaking"
+    },
+    {
+      "type": "minecraft:any_of",
+      "terms": "recondite:item/spell/check/ender/microgravity"
+    },
+    {
+      "type": "minecraft:int_value_check",
+      "value": "recondite:spell/ender",
+      "test": 3
+    }
+  ]
+}

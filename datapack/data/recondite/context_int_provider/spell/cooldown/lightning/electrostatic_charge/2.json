@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:score",
+  "target": {
+    "type": "minecraft:fixed",
+    "name": "#recondite.config"
+  },
+  "score": "recondite.config.electrostatic_charge.2.cooldown"
+}

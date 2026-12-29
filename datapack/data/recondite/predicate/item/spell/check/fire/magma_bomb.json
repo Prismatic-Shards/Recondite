@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spellbook_tier",
+          "test": 3
+        },
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spell/cooldown/fire/magma_bomb/main",
+          "test": {
+            "min": "recondite:spell/cooldown/fire/magma_bomb/3"
+          }
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spellbook_tier",
+          "test": 4
+        },
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spell/cooldown/fire/magma_bomb/main",
+          "test": {
+            "min": "recondite:spell/cooldown/fire/magma_bomb/4"
+          }
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spellbook_tier",
+          "test": 5
+        },
+        {
+          "type": "minecraft:int_value_check",
+          "value": "recondite:spell/cooldown/fire/magma_bomb/main",
+          "test": {
+            "min": "recondite:spell/cooldown/fire/magma_bomb/5"
+          }
+        }
+      ]
+    }
+  ]
+}

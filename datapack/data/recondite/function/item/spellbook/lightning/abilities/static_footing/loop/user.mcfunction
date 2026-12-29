@@ -1,1 +1,0 @@
-function recondite:item/spellbook/lightning/abilities/static_footing/2/score

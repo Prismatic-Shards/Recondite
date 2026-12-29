@@ -1,2 +1,2 @@
-tag @s remove recondite.freezing.victim
-scoreboard players reset @s recondite.freezing.victim
+tag @s remove recondite.ability.freezing.victim
+scoreboard players reset @s recondite.ability.freezing.victim

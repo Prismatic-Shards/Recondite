@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:mod",
+  "left": {
+    "type": "minecraft:score",
+    "target": {
+      "type": "minecraft:fixed",
+      "name": "@s"
+    },
+    "score": "recondite.ability.flame_volley.user"
+  },
+  "right": {
+    "type": "minecraft:score",
+    "target": {
+      "type": "minecraft:fixed",
+      "name": "@s"
+    },
+    "score": "recondite.ability.flame_volley.mod"
+  }
+}

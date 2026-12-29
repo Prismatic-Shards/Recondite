@@ -157,7 +157,8 @@
                 "minecraft:item_model": "recondite:lightning_elemental_spellbook",
                 "minecraft:custom_data": {
                   "recondite:item": "lightning_elemental_spellbook",
-                  "recondite:tier": "2"
+                  "recondite:tier": "2",
+                  "recondite:spellbook": true
                 },
                 "consumable": {
                   "animation": "none",

@@ -1,2 +1,3 @@
-tag @s remove recondite.icicle.user
-scoreboard players reset @s recondite.icicle.user
+tag @s remove recondite.ability.icicle.user
+
+scoreboard players reset @s recondite.ability.icicle.user

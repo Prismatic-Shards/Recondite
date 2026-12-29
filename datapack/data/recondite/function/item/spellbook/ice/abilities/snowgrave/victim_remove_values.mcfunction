@@ -1,3 +1,3 @@
-scoreboard players reset @s recondite.snowgrave.victim
-tag @s remove recondite.snowgrave.victim
+scoreboard players reset @s recondite.ability.snowgrave.victim
+tag @s remove recondite.ability.snowgrave.victim
 attribute @s movement_speed base reset

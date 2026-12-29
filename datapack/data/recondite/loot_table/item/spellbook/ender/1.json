@@ -137,7 +137,8 @@
                 "minecraft:item_model": "recondite:ender_elemental_spellbook",
                 "minecraft:custom_data": {
                   "recondite:item": "ender_elemental_spellbook",
-                  "recondite:tier": "1"
+                  "recondite:tier": "1",
+                  "recondite:spellbook": true
                 },
                 "consumable": {
                   "animation": "none",

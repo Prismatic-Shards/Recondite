@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:int_value_check",
+  "value": "recondite:spell/fire",
+  "test": 1
+}

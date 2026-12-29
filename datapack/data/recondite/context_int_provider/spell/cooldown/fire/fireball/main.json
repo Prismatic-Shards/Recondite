@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:score",
+  "target": {
+    "type": "minecraft:fixed",
+    "name": "@s"
+  },
+  "score": "recondite.ability.fireball.cooldown"
+}

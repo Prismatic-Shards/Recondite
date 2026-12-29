@@ -1,0 +1,1 @@
+execute positioned ^ ^ ^0.25 run function recondite:item/spellbook/ender/abilities/teleport/hit_check

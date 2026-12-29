@@ -1,4 +1,5 @@
-execute if entity @s[tag=recondite.discharge.1] run function recondite:item/spellbook/lightning/abilities/discharge/1/score
+scoreboard players add @s recondite.ability.discharge.user 1
 
+execute as @s[scores={recondite.ability.discharge.user=1..}] at @s run function recondite:item/spellbook/lightning/abilities/discharge/effect
 
-execute if entity @s[tag=recondite.discharge.2] run function recondite:item/spellbook/lightning/abilities/discharge/2/score
+execute if score @s recondite.ability.discharge.user = @s recondite.ability.discharge.time run function recondite:item/spellbook/lightning/abilities/discharge/end

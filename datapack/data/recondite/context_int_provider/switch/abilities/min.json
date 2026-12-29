@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:number_dispatcher",
+  "cases": [
+    {
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": "recondite:spellbook_tier",
+        "test": 1
+      },
+      "value": 6
+    },
+    {
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": "recondite:spellbook_tier",
+        "test": 2
+      },
+      "value": 7
+    },
+    {
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": "recondite:spellbook_tier",
+        "test": 3
+      },
+      "value": 8
+    }
+  ]
+}

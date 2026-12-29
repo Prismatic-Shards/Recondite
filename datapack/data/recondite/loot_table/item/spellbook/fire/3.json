@@ -177,7 +177,8 @@
                 "minecraft:item_model": "recondite:fire_elemental_spellbook",
                 "minecraft:custom_data": {
                   "recondite:item": "fire_elemental_spellbook",
-                  "recondite:tier": "3"
+                  "recondite:tier": "3",
+                  "recondite:spellbook": true
                 },
                 "consumable": {
                   "animation": "none",

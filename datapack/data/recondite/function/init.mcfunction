@@ -2,82 +2,151 @@ scoreboard objectives add MotionX dummy
 scoreboard objectives add MotionY dummy
 scoreboard objectives add MotionZ dummy
 
-scoreboard objectives add recondite.flame_volley.user dummy
-scoreboard objectives add recondite.flame_volley.cooldown dummy
+# Keeps track of the used Spellbook tier
+scoreboard objectives add recondite.spellbook.tier dummy
+scoreboard objectives add recondite.spellbook.max dummy
 
-scoreboard objectives add recondite.fire_slash.cooldown dummy
+# Fire Elemental Spellbook Abilities
+scoreboard objectives add recondite.ability.flame_volley.user dummy
+scoreboard objectives add recondite.ability.flame_volley.cooldown dummy
+scoreboard objectives add recondite.ability.flame_volley.time dummy
+scoreboard objectives add recondite.ability.flame_volley.mod dummy
+scoreboard objectives add recondite.ability.flame_volley.result dummy
 
-scoreboard objectives add recondite.fireball.cooldown dummy
-scoreboard objectives add recondite.firebolt.cooldown dummy
-scoreboard objectives add recondite.firebolt.user dummy
-scoreboard objectives add recondite.firebolt.projectile dummy
+scoreboard objectives add recondite.ability.fire_slash.cooldown dummy
 
-scoreboard objectives add recondite.magma_bomb.cooldown dummy
-scoreboard objectives add recondite.magma_bomb.user dummy
-scoreboard objectives add recondite.magma_bomb.projectile dummy
+scoreboard objectives add recondite.ability.fireball.cooldown dummy
+scoreboard objectives add recondite.ability.firebolt.cooldown dummy
+scoreboard objectives add recondite.ability.firebolt.user dummy
+scoreboard objectives add recondite.ability.firebolt.projectile dummy
 
-scoreboard objectives add recondite.ignition.user dummy
-scoreboard objectives add recondite.ignition.cooldown dummy
+scoreboard objectives add recondite.ability.magma_bomb.cooldown dummy
+scoreboard objectives add recondite.ability.magma_bomb.user dummy
+scoreboard objectives add recondite.ability.magma_bomb.projectile dummy
 
+scoreboard objectives add recondite.ability.ignition.user dummy
+scoreboard objectives add recondite.ability.ignition.cooldown dummy
 
-scoreboard objectives add recondite.icicle.cooldown dummy
-scoreboard objectives add recondite.icicle.projectile dummy
-scoreboard objectives add recondite.icicle.user dummy
+# Ice Elemental Spellbook Abilities
+scoreboard objectives add recondite.ability.icicle.cooldown dummy
+scoreboard objectives add recondite.ability.icicle.projectile dummy
+scoreboard objectives add recondite.ability.icicle.user dummy
+scoreboard objectives add recondite.ability.icicle.time dummy
 
-scoreboard objectives add recondite.snowgrave.cooldown dummy
-scoreboard objectives add recondite.snowgrave.user dummy
-scoreboard objectives add recondite.snowgrave.victim dummy
-scoreboard objectives add recondite.snowgrave.health health
-scoreboard objectives add recondite.snowgrave.health.vicitm dummy
+scoreboard objectives add recondite.ability.snowgrave.cooldown dummy
+scoreboard objectives add recondite.ability.snowgrave.user dummy
+scoreboard objectives add recondite.ability.snowgrave.victim dummy
+scoreboard objectives add recondite.ability.snowgrave.health health
+scoreboard objectives add recondite.ability.snowgrave.health.vicitm dummy
 
-scoreboard objectives add recondite.frostbite.cooldown dummy
+scoreboard objectives add recondite.ability.frostbite.cooldown dummy
 
-scoreboard objectives add recondite.freezing.victim dummy
+scoreboard objectives add recondite.ability.freezing.victim dummy
 
-scoreboard objectives add recondite.iceshock.cooldown dummy
+scoreboard objectives add recondite.ability.ice_shock.cooldown dummy
 
+# Ender Elemental Spellbook Abilities
+scoreboard objectives add recondite.ability.magic_missile.cooldown dummy
+scoreboard objectives add recondite.ability.magic_missile.user dummy
+scoreboard objectives add recondite.ability.magic_missile.projectile dummy
+scoreboard objectives add recondite.ability.magic_missile.time dummy
 
-scoreboard objectives add recondite.magic_missile.cooldown dummy
-scoreboard objectives add recondite.magic_missile.user dummy
-scoreboard objectives add recondite.magic_missile.projectile dummy
+scoreboard objectives add recondite.ability.teleport.cooldown dummy
+scoreboard objectives add recondite.ability.teleport.distance dummy
 
-scoreboard objectives add recondite.teleport.cooldown dummy
-scoreboard objectives add recondite.teleport.distance dummy
+scoreboard objectives add recondite.ability.microgravity.cooldown dummy
+scoreboard objectives add recondite.ability.microgravity.user dummy
 
-scoreboard objectives add recondite.microgravity.cooldown dummy
-scoreboard objectives add recondite.microgravity.user dummy
+# Lightning Elemental Spellbook Abilities
+scoreboard objectives add recondite.ability.discharge.cooldown dummy
+scoreboard objectives add recondite.ability.discharge.user dummy
+scoreboard objectives add recondite.ability.discharge.time dummy
 
+scoreboard objectives add recondite.ability.electrostatic_charge.cooldown dummy
+scoreboard objectives add recondite.ability.electrostatic_charge.user dummy
+scoreboard objectives add recondite.ability.electrostatic_charge.time dummy
 
-scoreboard objectives add recondite.discharge.cooldown dummy
-scoreboard objectives add recondite.discharge.user dummy
-scoreboard objectives add recondite.discharge.2.user dummy
+scoreboard objectives add recondite.ability.static_footing.cooldown dummy
+scoreboard objectives add recondite.ability.static_footing.user dummy
+scoreboard objectives add recondite.ability.static_footing.time dummy
 
-scoreboard objectives add recondite.electrostatic_charge.cooldown dummy
-scoreboard objectives add recondite.electrostatic_charge.user dummy
+scoreboard objectives add recondite.ability.electric_shock.cooldown dummy
+scoreboard objectives add recondite.ability.electric_shock.victim dummy
 
-scoreboard objectives add recondite.static.cooldown dummy
-scoreboard objectives add recondite.static.user dummy
+scoreboard objectives add recondite.ability.lightning_strike.amount dummy
+scoreboard objectives add recondite.ability.lightning_strike.cooldown dummy
+scoreboard objectives add recondite.ability.lightning_strike.user dummy
 
-scoreboard objectives add recondite.shock.cooldown dummy
-scoreboard objectives add recondite.shock.victim dummy
+# Spellbook Scrolling
+scoreboard objectives add recondite.switch.lightning.cooldown dummy
+scoreboard objectives add recondite.switch.ice.cooldown dummy
+scoreboard objectives add recondite.switch.ender.cooldown dummy
+scoreboard objectives add recondite.switch.fire.cooldown dummy
 
-scoreboard objectives add recondite.lightning_spell.value dummy
-scoreboard objectives add recondite.lightning.cooldown dummy
-
-
-scoreboard objectives add recondite.fire_switch.cooldown dummy
-scoreboard objectives add recondite.ice_switch.cooldown dummy
-scoreboard objectives add recondite.ender_switch.cooldown dummy
-scoreboard objectives add recondite.ice_switch.cooldown dummy
-scoreboard objectives add recondite.lightning_switch.cooldown dummy
-
-scoreboard objectives add recondite.wither.cooldown dummy
-scoreboard objectives add recondite.vine.cooldown dummy
 scoreboard objectives add recondite.thorn_ring.equip dummy
-scoreboard objectives add recondite.ice_spell.value dummy
-scoreboard objectives add recondite.fire_spell.value dummy
-scoreboard objectives add recondite.fire_spell.2.value dummy
-scoreboard objectives add recondite.ender_spell.value dummy
+
+scoreboard objectives add recondite.spell.lightning.value dummy
+scoreboard objectives add recondite.spell.ice.value dummy
+scoreboard objectives add recondite.spell.fire.value dummy
+scoreboard objectives add recondite.spell.ender.value dummy
+
+# Configuration Settings for Cooldowns (Soon)
+
+## Fire Elemental Spellbook
+scoreboard objectives add recondite.config.flame_volley.1.cooldown dummy
+scoreboard objectives add recondite.config.flame_volley.2.cooldown dummy
+scoreboard objectives add recondite.config.flame_volley.3.cooldown dummy
+scoreboard objectives add recondite.config.flame_volley.4.cooldown dummy
+scoreboard objectives add recondite.config.flame_volley.5.cooldown dummy
+
+scoreboard objectives add recondite.config.firebolt.1.cooldown dummy
+scoreboard objectives add recondite.config.firebolt.2.cooldown dummy
+scoreboard objectives add recondite.config.firebolt.3.cooldown dummy
+scoreboard objectives add recondite.config.firebolt.4.cooldown dummy
+scoreboard objectives add recondite.config.firebolt.5.cooldown dummy
+
+scoreboard objectives add recondite.config.ignition.1.cooldown dummy
+scoreboard objectives add recondite.config.ignition.2.cooldown dummy
+scoreboard objectives add recondite.config.ignition.3.cooldown dummy
+scoreboard objectives add recondite.config.ignition.4.cooldown dummy
+scoreboard objectives add recondite.config.ignition.5.cooldown dummy
+
+scoreboard objectives add recondite.config.fireball.2.cooldown dummy
+scoreboard objectives add recondite.config.fireball.3.cooldown dummy
+scoreboard objectives add recondite.config.fireball.4.cooldown dummy
+scoreboard objectives add recondite.config.fireball.5.cooldown dummy
+
+scoreboard objectives add recondite.config.magma_bomb.3.cooldown dummy
+scoreboard objectives add recondite.config.magma_bomb.4.cooldown dummy
+scoreboard objectives add recondite.config.magma_bomb.5.cooldown dummy
+
+## Ice Elemental Spellbook
+scoreboard objectives add recondite.config.icicle.1.cooldown dummy
+
+scoreboard objectives add recondite.config.frostbite.1.cooldown dummy
+
+scoreboard objectives add recondite.config.ice_shock.1.cooldown dummy
+
+
+## Lightning Elemental Spellbook
+scoreboard objectives add recondite.config.lightning_strike.1.cooldown dummy
+scoreboard objectives add recondite.config.lightning_strike.2.cooldown dummy
+
+scoreboard objectives add recondite.config.discharge.1.cooldown dummy
+scoreboard objectives add recondite.config.discharge.2.cooldown dummy
+
+scoreboard objectives add recondite.config.electrostatic_charge.1.cooldown dummy
+scoreboard objectives add recondite.config.electrostatic_charge.2.cooldown dummy
+
+scoreboard objectives add recondite.config.static_footing.2.cooldown dummy
+
+
+## Ender Elemental Spellbook
+scoreboard objectives add recondite.config.magic_missile.1.cooldown dummy
+scoreboard objectives add recondite.config.teleport.1.cooldown dummy
+scoreboard objectives add recondite.config.microgravity.1.cooldown dummy
+
+## END OF CONFIGURATION STUFF
 
 
 scoreboard objectives add recondite.misc dummy
