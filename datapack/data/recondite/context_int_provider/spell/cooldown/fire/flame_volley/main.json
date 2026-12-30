@@ -1,8 +1,8 @@
 {
   "type": "minecraft:score",
   "target": {
-    "type": "minecraft:fixed",
-    "name": "@s"
+    "type": "minecraft:context",
+    "target": "this"
   },
   "score": "recondite.ability.flame_volley.cooldown"
 }

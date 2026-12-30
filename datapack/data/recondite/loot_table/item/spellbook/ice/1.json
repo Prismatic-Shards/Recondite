@@ -7,16 +7,16 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:jigsaw",
+          "name": "minecraft:warped_fungus_on_a_stick",
           "weight": 1,
           "modifier": [
             {
               "type": "minecraft:set_name",
               "name": [
                 {
-                  "translate": "item.recondite.ice_elemental_spellbook",
+                  "translate": "item.recondite.spellbook.ice",
                   "fallback": "Ice Elemental Spellbook",
-                  "color": "#fcfc54",
+                  "color": "#a1f6f9",
                   "italic": false
                 }
               ]
@@ -24,14 +24,23 @@
             {
               "type": "minecraft:set_lore",
               "lore": [
+                [
+                  {
+                    "translate": "item.recondite.spellbook.tier",
+                    "fallback": "Tier",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  " ",
+                  {
+                    "translate": "enchantment.level.1",
+                    "fallback": "I",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
                 {
-                  "translate": "items.recondite.tier_1",
-                  "fallback": "Tier 1",
-                  "color": "#fcfc54",
-                  "italic": false
-                },
-                {
-                  "translate": "item.recondite.ice_elemental_spellbook.description.1",
+                  "translate": "item.recondite.spellbook.ice.description.1",
                   "fallback": "Spellbook imbued with Freezing Winds",
                   "color": "#5454fc",
                   "italic": false
@@ -39,17 +48,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.ice_elemental_spellbook.icicle",
+                    "translate": "ability.recondite.icicle",
                     "fallback": "Icicle",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (3s)",
                     "color": "#00a800",
@@ -59,17 +78,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.ice_elemental_spellbook.frostbite",
+                    "translate": "ability.recondite.frostbite",
                     "fallback": "Frostbite",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (15s)",
                     "color": "#00a800",
@@ -79,25 +108,36 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.ice_elemental_spellbook.ice_shock",
+                    "translate": "ability.recondite.ice_shock",
                     "fallback": "Ice Shock",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (20s)",
                     "color": "#00a800",
                     "italic": false
                   }
                 ],
+                "",
                 {
-                  "translate": "items.recondite.main_hand",
+                  "translate": "item.modifiers.mainhand",
                   "fallback": "When in Main Hand:",
                   "color": "#a8a8a8",
                   "italic": false
@@ -140,12 +180,8 @@
                   "recondite:tier": "1",
                   "recondite:spellbook": true
                 },
-                "consumable": {
-                  "animation": "none",
-                  "consume_seconds": 100,
-                  "has_consume_particles": false
-                },
-                "max_stack_size": 1
+                "max_stack_size": 1,
+                "!max_damage": {}
               }
             }
           ]

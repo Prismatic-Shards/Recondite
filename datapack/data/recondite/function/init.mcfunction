@@ -2,9 +2,19 @@ scoreboard objectives add MotionX dummy
 scoreboard objectives add MotionY dummy
 scoreboard objectives add MotionZ dummy
 
-# Keeps track of the used Spellbook tier
+# Spellbook Stuff
+scoreboard objectives add recondite.spellbook.switch.cooldown dummy
 scoreboard objectives add recondite.spellbook.tier dummy
 scoreboard objectives add recondite.spellbook.max dummy
+
+scoreboard objectives add recondite.right_click minecraft.used:minecraft.warped_fungus_on_a_stick
+
+# Spellbook Display Entity Scores
+scoreboard objectives add recondite.spellbook.lightning.position dummy
+scoreboard objectives add recondite.spellbook.lightning.movement dummy
+scoreboard objectives add recondite.config.spellbook.lightning.u dummy
+scoreboard objectives add recondite.config.spellbook.lightning.d dummy
+
 
 # Fire Elemental Spellbook Abilities
 scoreboard objectives add recondite.ability.flame_volley.user dummy
@@ -77,11 +87,6 @@ scoreboard objectives add recondite.ability.lightning_strike.amount dummy
 scoreboard objectives add recondite.ability.lightning_strike.cooldown dummy
 scoreboard objectives add recondite.ability.lightning_strike.user dummy
 
-# Spellbook Scrolling
-scoreboard objectives add recondite.switch.lightning.cooldown dummy
-scoreboard objectives add recondite.switch.ice.cooldown dummy
-scoreboard objectives add recondite.switch.ender.cooldown dummy
-scoreboard objectives add recondite.switch.fire.cooldown dummy
 
 scoreboard objectives add recondite.thorn_ring.equip dummy
 
@@ -91,6 +96,8 @@ scoreboard objectives add recondite.spell.fire.value dummy
 scoreboard objectives add recondite.spell.ender.value dummy
 
 # Configuration Settings for Cooldowns (Soon)
+## Load default config settings
+function recondite:config/init
 
 ## Fire Elemental Spellbook
 scoreboard objectives add recondite.config.flame_volley.1.cooldown dummy

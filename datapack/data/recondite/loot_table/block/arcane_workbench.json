@@ -19,6 +19,19 @@
                   "recondite:item": "arcane_workbench"
                 }
               }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                {
+                  "translate": "Recondite",
+                  "color": "#d8e4ec",
+                  "font": "recondite:tooltip",
+                  "italic": false
+                }
+              ],
+              "entity": "this",
+              "mode": "replace_all"
             }
           ]
         }

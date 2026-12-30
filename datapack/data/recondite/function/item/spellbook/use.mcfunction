@@ -1,6 +1,6 @@
 advancement revoke @s only recondite:main/item/spellbook/use
 
-data modify storage recondite:temp spellbook.item set from entity @s Item
+data modify storage recondite:temp spellbook.item set from entity @s SelectedItem
 
 data merge storage recondite:temp {spellbook:{name:""}}
 

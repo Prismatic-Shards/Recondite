@@ -1,0 +1,1 @@
+execute if entity @s[tag=recondite.spellbook.fire.interaction] run particle flame ^ ^0.50 ^ 0.25 0.25 0.25 0.005 1 force

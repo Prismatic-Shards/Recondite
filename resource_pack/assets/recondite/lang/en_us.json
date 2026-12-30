@@ -44,7 +44,7 @@
   "message.recondite.snowgrave.weak": "Too weak...",
   "message.recondite.spellbook.cooldown": "Spell under Cooldown",
   "message.recondite.spellbook.disabled": "Spell not available",
-  "message.recondite.spellbook.select": "|| Spell is now",
+  "message.recondite.spellbook.select": "Spell is now",
   "message.recondite.thorn_ring.equip": "Endure the pain to be stronger...",
-  "recondite": "recondite"
+  "recondite": "Recondite"
 }

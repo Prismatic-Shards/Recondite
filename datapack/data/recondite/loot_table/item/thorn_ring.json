@@ -16,7 +16,7 @@
                 {
                   "translate": "item.recondite.thorn_ring",
                   "fallback": "Thorn Ring",
-                  "color": "#fcfc54",
+                  "color": "white",
                   "italic": false
                 }
               ]
@@ -32,7 +32,7 @@
                 },
                 "",
                 {
-                  "translate": "items.recondite.in_offhand",
+                  "translate": "item.modifiers.offhand",
                   "fallback": "When in Offhand:",
                   "color": "#a8a8a8",
                   "italic": false
@@ -56,11 +56,10 @@
                   }
                 ],
                 [
-                  "",
                   {
-                    "translate": "item.recondite.thorn_ring.description.4",
-                    "fallback": "Inflicts damage when casting spells",
-                    "color": "#ff5555",
+                    "translate": "Recondite",
+                    "color": "#d8e4ec",
+                    "font": "recondite:tooltip",
                     "italic": false
                   }
                 ]

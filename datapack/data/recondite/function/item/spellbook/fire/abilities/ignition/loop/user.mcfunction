@@ -1,1 +1,0 @@
-execute if entity @s[tag=recondite.ignition.user] run function recondite:item/spellbook/fire/abilities/ignition/score

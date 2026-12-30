@@ -1,3 +1,8 @@
+
+execute unless score #recondite.config recondite.config.spellbook.lightning.u matches ..2147483647 run scoreboard players set #recondite.config recondite.config.spellbook.lightning.u 100
+
+execute unless score #recondite.config recondite.config.spellbook.lightning.d matches ..2147483647 run scoreboard players set #recondite.config recondite.config.spellbook.lightning.d 0
+
 # Fire Elemental Spellbook
 execute unless score #recondite.config recondite.config.firebolt.1.cooldown matches ..2147483647 run scoreboard players set #recondite.config recondite.config.firebolt.1.cooldown 160
 execute unless score #recondite.config recondite.config.firebolt.2.cooldown matches ..2147483647 run scoreboard players set #recondite.config recondite.config.firebolt.2.cooldown 160

@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "click_book": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:interaction",
+            "nbt": {
+              "Tags": [
+                "recondite.spellbook.fire.interaction"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "click_book"
+    ]
+  ],
+  "rewards": {
+    "function": "recondite:mechanic/structure/click_interaction"
+  }
+}

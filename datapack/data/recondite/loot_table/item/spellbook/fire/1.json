@@ -7,16 +7,16 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:jigsaw",
+          "name": "minecraft:warped_fungus_on_a_stick",
           "weight": 1,
           "modifier": [
             {
               "type": "minecraft:set_name",
               "name": [
                 {
-                  "translate": "item.recondite.fire_elemental_spellbook",
+                  "translate": "item.recondite.spellbook.fire",
                   "fallback": "Fire Elemental Spellbook",
-                  "color": "#fcfc54",
+                  "color": "#fc6a35",
                   "italic": false
                 }
               ]
@@ -24,14 +24,23 @@
             {
               "type": "minecraft:set_lore",
               "lore": [
+                [
+                  {
+                    "translate": "item.recondite.spellbook.tier",
+                    "fallback": "Tier",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  " ",
+                  {
+                    "translate": "enchantment.level.1",
+                    "fallback": "I",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
                 {
-                  "translate": "items.recondite.tier_1",
-                  "fallback": "Tier 1",
-                  "color": "#fcfc54",
-                  "italic": false
-                },
-                {
-                  "translate": "item.recondite.fire_elemental_spellbook.description.1",
+                  "translate": "item.recondite.spellbook.fire.description.1",
                   "fallback": "Spellbook imbued with flames of the Nether",
                   "color": "#5454fc",
                   "italic": false
@@ -39,17 +48,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.fire_elemental_spellbook.firebolt",
+                    "translate": "ability.recondite.firebolt",
                     "fallback": "Firebolt ||",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (8s)",
                     "color": "#00a800",
@@ -59,17 +78,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.fire_elemental_spellbook.ignition",
+                    "translate": "ability.recondite.ignition",
                     "fallback": "Ignition ||",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (25s)",
                     "color": "#00a800",
@@ -79,25 +108,36 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.fire_elemental_spellbook.flame_volley",
+                    "translate": "ability.recondite.flame_volley",
                     "fallback": "Flame Volley ||",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (10s)",
                     "color": "#00a800",
                     "italic": false
                   }
                 ],
+                "",
                 {
-                  "translate": "items.recondite.main_hand",
+                  "translate": "item.modifiers.mainhand",
                   "fallback": "When in Main Hand:",
                   "color": "#a8a8a8",
                   "italic": false
@@ -140,12 +180,8 @@
                   "recondite:tier": "1",
                   "recondite:spellbook": true
                 },
-                "consumable": {
-                  "animation": "none",
-                  "consume_seconds": 100,
-                  "has_consume_particles": false
-                },
-                "max_stack_size": 1
+                "max_stack_size": 1,
+                "!max_damage": {}
               }
             }
           ]

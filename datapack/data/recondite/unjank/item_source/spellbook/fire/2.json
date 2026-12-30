@@ -1,6 +1,6 @@
 {
   "type": "unjank:loot",
-  "loot": "recondite:item/spellbook/fire/1_tier_2",
+  "loot": "recondite:item/spellbook/fire/2",
   "after": {
     "items": "minecraft:mace"
   }

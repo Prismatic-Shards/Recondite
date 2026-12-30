@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:score",
-  "target": {
-    "type": "minecraft:fixed",
-    "name": "@s"
-  },
-  "score": "recondite.switch.ice.cooldown"
-}

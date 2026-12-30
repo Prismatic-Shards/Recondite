@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:score",
+  "target": {
+    "type": "minecraft:context",
+    "target": "this"
+  },
+  "score": "recondite.spellbook.switch.cooldown"
+}

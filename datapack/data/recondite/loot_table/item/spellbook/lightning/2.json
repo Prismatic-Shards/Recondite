@@ -7,16 +7,16 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:jigsaw",
+          "name": "minecraft:warped_fungus_on_a_stick",
           "weight": 1,
           "modifier": [
             {
               "type": "minecraft:set_name",
               "name": [
                 {
-                  "translate": "item.recondite.lightning_elemental_spellbook",
+                  "translate": "item.recondite.spellbook.lightning",
                   "fallback": "Lightning Elemental Spellbook",
-                  "color": "#fcfc54",
+                  "color": "#85d6ff",
                   "italic": false
                 }
               ]
@@ -24,14 +24,23 @@
             {
               "type": "minecraft:set_lore",
               "lore": [
+                [
+                  {
+                    "translate": "item.recondite.spellbook.tier",
+                    "fallback": "Tier",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  " ",
+                  {
+                    "translate": "enchantment.level.2",
+                    "fallback": "II",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
                 {
-                  "translate": "items.recondite.tier_2",
-                  "fallback": "Tier 2",
-                  "color": "#fcfc54",
-                  "italic": false
-                },
-                {
-                  "translate": "item.recondite.lightning_elemental_spellbook.description.1",
+                  "translate": "item.recondite.spellbook.lightning.description.1",
                   "fallback": "Spellbook imbued with Rumbling Lightning",
                   "color": "#5454fc",
                   "italic": false
@@ -39,17 +48,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.lightning_elemental_spellbook.lightning_strike",
+                    "translate": "ability.recondite.lightning_strike",
                     "fallback": "Lightning Strike",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_2",
-                    "fallback": "Tier 2",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.2",
+                      "fallback": "II",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (10s)",
                     "color": "#00a800",
@@ -59,17 +78,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.lightning_elemental_spellbook.discharge",
+                    "translate": "ability.recondite.discharge",
                     "fallback": "Discharge",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_2",
-                    "fallback": "Tier 2",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.2",
+                      "fallback": "II",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (20s)",
                     "color": "#00a800",
@@ -79,17 +108,27 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.lightning_elemental_spellbook.electrostatic_charge",
+                    "translate": "ability.recondite.electrostatic_charge",
                     "fallback": "Electrostatic Charge",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_2",
-                    "fallback": "Tier 2",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.2",
+                      "fallback": "II",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (10s)",
                     "color": "#00a800",
@@ -99,25 +138,36 @@
                 [
                   "",
                   {
-                    "translate": "item.recondite.lightning_elemental_spellbook.static_footing",
+                    "translate": "ability.recondite.static_footing",
                     "fallback": "Static Footing",
                     "color": "#00a800",
                     "italic": false
                   },
-                  {
-                    "translate": "items.recondite.tier_1",
-                    "fallback": "Tier 1",
-                    "color": "#00a800",
-                    "italic": false
-                  },
+                  [
+                    " ",
+                    {
+                      "translate": "item.recondite.spellbook.tier",
+                      "fallback": "Tier",
+                      "color": "#00a800",
+                      "italic": false
+                    },
+                    " ",
+                    {
+                      "translate": "enchantment.level.1",
+                      "fallback": "I",
+                      "color": "#00a800",
+                      "italic": false
+                    }
+                  ],
                   {
                     "text": " (80s)",
                     "color": "#00a800",
                     "italic": false
                   }
                 ],
+                "",
                 {
-                  "translate": "items.recondite.main_hand",
+                  "translate": "item.modifiers.mainhand",
                   "fallback": "When in Main Hand:",
                   "color": "#a8a8a8",
                   "italic": false
@@ -160,12 +210,8 @@
                   "recondite:tier": "2",
                   "recondite:spellbook": true
                 },
-                "consumable": {
-                  "animation": "none",
-                  "consume_seconds": 100,
-                  "has_consume_particles": false
-                },
-                "max_stack_size": 1
+                "max_stack_size": 1,
+                "!max_damage": {}
               }
             }
           ]

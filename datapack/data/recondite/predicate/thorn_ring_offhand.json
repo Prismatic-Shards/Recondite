@@ -7,8 +7,8 @@
         "items": "minecraft:vindicator_spawn_egg",
         "components": {
           "minecraft:custom_data": {
-                  "recondite:item": "thorn_ring"
-                }
+            "recondite:item": "thorn_ring"
+          }
         }
       }
     }

@@ -44,7 +44,7 @@
   "message.recondite.snowgrave.weak": "Zu schwach...",
   "message.recondite.spellbook.cooldown": "Zauber lädt noch auf",
   "message.recondite.spellbook.disabled": "Zauber nicht verfügbar",
-  "message.recondite.spellbook.select": "|| Spell is now",
+  "message.recondite.spellbook.select": "Spell is now",
   "message.recondite.thorn_ring.equip": "Ertrage dem Schmerz, um stärker zu werden...",
   "recondite": "recondite"
 }

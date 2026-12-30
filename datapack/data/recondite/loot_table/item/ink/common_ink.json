@@ -14,7 +14,7 @@
               "type": "minecraft:set_name",
               "name": [
                 {
-                  "translate": "items.recondite.common_ink",
+                  "translate": "item.recondite.ink.common",
                   "fallback": "Common Ink",
                   "italic": false
                 }
@@ -24,9 +24,16 @@
               "type": "minecraft:set_lore",
               "lore": [
                 {
-                  "translate": "items.recondite.ink_upgrade",
+                  "translate": "item.recondite.ink.upgrade",
                   "fallback": "Used to upgrade Spellbooks",
                   "color": "#a8a8a8",
+                  "italic": false
+                },
+                "",
+                {
+                  "translate": "Recondite",
+                  "color": "#d8e4ec",
+                  "font": "recondite:tooltip",
                   "italic": false
                 }
               ],

@@ -1,0 +1,87 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:inverted",
+      "term": "recondite:is_sneaking"
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:any_of",
+        "terms": [
+          {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:any_of",
+                "terms": "recondite:item/spell/check/fire/firebolt"
+              },
+              {
+                "type": "minecraft:int_value_check",
+                "value": "recondite:spell/fire",
+                "test": 1
+              }
+            ]
+          },
+          {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:any_of",
+                "terms": "recondite:item/spell/check/fire/ignition"
+              },
+              {
+                "type": "minecraft:int_value_check",
+                "value": "recondite:spell/fire",
+                "test": 2
+              }
+            ]
+          },
+          {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:any_of",
+                "terms": "recondite:item/spell/check/fire/flame_volley"
+              },
+              {
+                "type": "minecraft:int_value_check",
+                "value": "recondite:spell/fire",
+                "test": 3
+              }
+            ]
+          },
+          {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:any_of",
+                "terms": "recondite:item/spell/check/fire/fireball"
+              },
+              {
+                "type": "minecraft:int_value_check",
+                "value": "recondite:spell/fire",
+                "test": 4
+              }
+            ]
+          },
+          {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:any_of",
+                "terms": "recondite:item/spell/check/fire/magma_bomb"
+              },
+              {
+                "type": "minecraft:int_value_check",
+                "value": "recondite:spell/fire",
+                "test": 5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

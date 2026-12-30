@@ -10,3 +10,5 @@ execute if entity @s[tag=recondite.snowgrave.marker.2] rotated ~120 ~ run partic
 execute if entity @s[tag=recondite.snowgrave.marker.2] rotated ~240 ~ run particle snowflake ^ ^ ^10 0.01 3 0.01 0.15 100
 
 execute if entity @s[tag=recondite.arcane_workbench] run function recondite:block/arcane_workbench/loop/marker
+
+execute if entity @s[tag=recondite.spellbook.lightning.marker] run function recondite:mechanic/structure/ancient_tower/marker_loop

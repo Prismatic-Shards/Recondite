@@ -1,0 +1,58 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "weight": 1,
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": [
+                {
+                  "translate": "item.recondite.inferno_fortress_map",
+                  "fallback": "Inferno Fortress Map",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                "",
+                {
+                  "translate": "Recondite",
+                  "color": "#d8e4ec",
+                  "font": "recondite:tooltip",
+                  "italic": false
+                }
+              ],
+              "entity": "this",
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "recondite:inferno_fortress_map",
+                "minecraft:custom_data": {
+                  "recondite:item": "inferno_fortress_map"
+                },
+                "rarity": "uncommon"
+              }
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#recondite:map/inferno_fortress",
+              "decoration": "banner_red",
+              "zoom": 3,
+              "search_radius": 96,
+              "skip_existing_chunks": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

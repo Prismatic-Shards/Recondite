@@ -7,13 +7,21 @@ execute if entity @s[tag=recondite.ability.microgravity.user] at @s run function
 execute if entity @s[tag=recondite.ability.firebolt.user] at @s run function recondite:item/spellbook/fire/abilities/firebolt/loop/user
 execute if entity @s[tag=recondite.ability.magma_bomb.user] at @s run function recondite:item/spellbook/fire/abilities/magma_bomb/loop/user
 execute if entity @s[tag=recondite.ability.flame_volley.user] run function recondite:item/spellbook/fire/abilities/flame_volley/summon
-execute if entity @s[tag=recondite.ability.ignition.user] run function recondite:item/spellbook/fire/abilities/ignition/loop/user
+execute if entity @s[tag=recondite.ability.ignition.user] run function recondite:item/spellbook/fire/abilities/ignition/score
 
 
 execute if entity @s[tag=recondite.ability.electrostatic_charge.user] run function recondite:item/spellbook/lightning/abilities/electrostatic_charge/loop/user
 execute if entity @s[tag=recondite.ability.discharge.user] run function recondite:item/spellbook/lightning/abilities/discharge/loop/user
 execute if entity @s[tag=recondite.static_footing.user] run function recondite:item/spellbook/lightning/abilities/static_footing/score
 
+# Cooldowns
+execute unless score @s recondite.spellbook.switch.cooldown matches 5.. run \
+scoreboard players add @s recondite.spellbook.switch.cooldown 1
+
+#execute if score @s recondite.spellbook.switch.cooldown matches 5.. run \
+scoreboard players set @s recondite.spellbook.switch.cooldown 1
+
+execute unless score @s recondite.spellbook.switch.cooldown matches ..2147483647 run scoreboard players set @s recondite.spellbook.switch.cooldown 0
 
 scoreboard players add @s recondite.ability.fireball.cooldown 1
 scoreboard players add @s recondite.ability.magma_bomb.cooldown 1
@@ -21,11 +29,6 @@ scoreboard players add @s recondite.ability.firebolt.cooldown 1
 scoreboard players add @s recondite.ability.flame_volley.cooldown 1
 scoreboard players add @s recondite.ability.ignition.cooldown 1
 scoreboard players add @s recondite.ability.fire_slash.cooldown 1
-
-scoreboard players add @s recondite.switch.ice.cooldown 1
-scoreboard players add @s recondite.switch.fire.cooldown 1
-scoreboard players add @s recondite.switch.ender.cooldown 1
-scoreboard players add @s recondite.switch.lightning.cooldown 1
 
 scoreboard players add @s recondite.ability.lightning_strike.cooldown 1
 scoreboard players add @s recondite.ability.discharge.cooldown 1
@@ -50,7 +53,10 @@ execute if entity @s[scores={recondite.spell.lightning.value=0}] run scoreboard 
 execute if entity @s[scores={recondite.spell.fire.value=0}] run scoreboard players add @s recondite.spell.fire.value 1
 execute if entity @s[scores={recondite.spell.ender.value=0}] run scoreboard players add @s recondite.spell.ender.value 1
 
+execute if score @s recondite.right_click matches 1.. \
+run function recondite:mechanic/right_click
 
+#idfk
 execute if predicate recondite:thorn_ring_offhand run tag @s add recondite.thorn.equip
 execute if entity @s[tag=recondite.thorn.equip] run scoreboard players add @s recondite.thorn_ring.equip 1
 execute if entity @s[tag=recondite.thorn.equip,scores={recondite.thorn_ring.equip=1}] run title @s actionbar [{"color":"yellow","fallback":"Endure the pain to be stronger...","translate":"message.recondite.equip_thorn_ring"}," "]

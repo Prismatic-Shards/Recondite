@@ -14,7 +14,7 @@
               "type": "minecraft:set_name",
               "name": [
                 {
-                  "translate": "item.recondite.legendary_ink",
+                  "translate": "item.recondite.ink.legendary",
                   "fallback": "Legendary Ink",
                   "italic": false
                 }
@@ -24,9 +24,16 @@
               "type": "minecraft:set_lore",
               "lore": [
                 {
-                  "translate": "items.recondite.ink_upgrade",
+                  "translate": "item.recondite.ink.upgrade",
                   "fallback": "Used to upgrade Spellbooks",
                   "color": "#a8a8a8",
+                  "italic": false
+                },
+                "",
+                {
+                  "translate": "Recondite",
+                  "color": "#d8e4ec",
+                  "font": "recondite:tooltip",
                   "italic": false
                 }
               ],
@@ -40,7 +47,7 @@
                 "minecraft:custom_data": {
                   "recondite:item": "legendary_ink"
                 },
-                "rarity": "rare",
+                "rarity": "epic",
                 "!minecraft:entity_data": {}
               }
             }

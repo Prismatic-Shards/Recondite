@@ -7,7 +7,7 @@
         "value": "recondite:spellbook_tier",
         "test": 1
       },
-      "value": 6
+      "value": 4
     },
     {
       "condition": {
@@ -15,7 +15,7 @@
         "value": "recondite:spellbook_tier",
         "test": 2
       },
-      "value": 7
+      "value": 5
     },
     {
       "condition": {
@@ -23,7 +23,7 @@
         "value": "recondite:spellbook_tier",
         "test": 3
       },
-      "value": 8
+      "value": 6
     }
   ]
 }
