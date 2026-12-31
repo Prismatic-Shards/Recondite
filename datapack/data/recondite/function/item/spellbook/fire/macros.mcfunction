@@ -1,6 +1,6 @@
 # Tier 1
 execute if score @s recondite.spellbook.tier matches 1 run data merge storage \
-recondite:temp {spellbook:{abilities:{firebolt:{damage: 6, tier: 2},ignition:{speed_amp: 0, haste_amp: 0},flame_volley:{time: 25, mod: 5}}}}
+recondite:temp {spellbook:{abilities:{firebolt:{damage: 6},ignition:{speed_amp: 0, haste_amp: 0},flame_volley:{time: 25, mod: 5}}}}
 
 # Tier 2
 execute if score @s recondite.spellbook.tier matches 2 run data merge storage \

@@ -1,8 +1,5 @@
-execute as @e[dx=0,tag=!recondite.lightning_strike.user] positioned ~-.99 ~-.99 ~-.99 if entity @s[dx=0,tag=!recondite.lightning_strike.user] run function recondite:item/spellbook/lightning/abilities/lightning_strike/summon
+tp ^ ^ ^2
 
-execute as @e[dx=0,tag=!recondite.lightning_strike.user] positioned ~-.99 ~-.99 ~-.99 if entity @s[dx=0,tag=!recondite.lightning_strike.user] run return fail
+execute if entity @n[tag=!recondite.lightning_strike.user,distance=..1] run function recondite:item/spellbook/lightning/abilities/lightning_strike/summon with entity @s data
 
-tag @s remove recondite.lightning_strike
-
-execute if block ~ ~ ~ air run function recondite:item/spellbook/lightning/abilities/lightning_strike/lightning_strike
-execute unless block ~ ~ ~ air run function recondite:item/spellbook/lightning/abilities/lightning_strike/summon
+execute unless block ~ ~ ~ air run function recondite:item/spellbook/lightning/abilities/lightning_strike/summon with entity @s data

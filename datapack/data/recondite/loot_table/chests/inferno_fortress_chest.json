@@ -146,15 +146,6 @@
         "max": 2,
         "min": 0
       }
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "value": "recondite:item/spellbook/fire/1"
-        }
-      ]
     }
   ],
   "random_sequence": "recondite:chests/inferno_fortress_chest"

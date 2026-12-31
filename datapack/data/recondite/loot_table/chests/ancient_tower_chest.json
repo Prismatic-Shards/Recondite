@@ -146,15 +146,6 @@
         "max": 2,
         "min": 1
       }
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "value": "recondite:item/spellbook/lightning/1"
-        }
-      ]
     }
   ],
   "random_sequence": "recondite:chests/ancient_tower_chest"
