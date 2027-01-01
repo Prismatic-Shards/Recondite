@@ -1,5 +1,6 @@
 tag @s add recondite.ability.snowgrave.victim
-tag @s remove recondite.ability.freezing.victim
-summon marker ~ ~ ~ {Tags:["recondite.snowgrave.marker.1","recondite.marker","smithed.entity","smithed.strict"]}
-summon marker ~ ~ ~ {Tags:["recondite.snowgrave.marker.2","recondite.marker","smithed.entity","smithed.strict"]}
-attribute @s movement_speed base set 0
+
+summon marker ~ ~ ~ {Tags:["recondite.snowgrave.marker","recondite.marker.1","smithed.entity","smithed.strict"]}
+summon marker ~ ~ ~ {Tags:["recondite.snowgrave.marker","recondite.marker.2","smithed.entity","smithed.strict"]}
+
+attribute @s movement_speed modifier add recondite:snowgrave -1 add_multiplied_total

@@ -7,6 +7,7 @@ execute if predicate recondite:item/cooldown/ice run function recondite:item/spe
 execute if predicate recondite:item/use/ice/icicle run function recondite:item/spellbook/ice/abilities/icicle/use with storage recondite:temp spellbook.abilities.icicle
 execute if predicate recondite:item/use/ice/frostbite run function recondite:item/spellbook/ice/abilities/frostbite/use with storage recondite:temp spellbook.abilities.frostbite
 execute if predicate recondite:item/use/ice/ice_shock run function recondite:item/spellbook/ice/abilities/ice_shock/use with storage recondite:temp spellbook.abilities.ice_shock
+execute if predicate recondite:item/use/ice/snowgrave run function recondite:item/spellbook/ice/abilities/snowgrave/use with storage recondite:temp spellbook.abilities.snowgrave
 
 
 #execute if predicate recondite:thorn_ring_offhand unless predicate recondite:is_sneaking as @s[scores={recondite.ability.snowgrave.cooldown=1800..,recondite.spell.ice.value=4,recondite.ability.snowgrave.health=11..}] run function recondite:item/spellbook/ice/abilities/snowgrave/check

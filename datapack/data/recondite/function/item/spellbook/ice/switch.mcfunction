@@ -16,7 +16,7 @@ execute if predicate recondite:item/spell/ice/icicle run \
 function recondite:item/spellbook/message/switch {color:"yellow", translation: "ability.recondite.icicle"}
 
 ## Frostbite
-execute if predicate recondite:item/spell/ice/frostbite run \
+execute if predicate recondite:item/spell/ice/frostbite/frostbite run \
 function recondite:item/spellbook/message/switch {color:"yellow", translation: "ability.recondite.frostbite"}
 
 ## Ice Shock
@@ -24,5 +24,5 @@ execute if predicate recondite:item/spell/ice/ice_shock run \
 function recondite:item/spellbook/message/switch {color:"yellow", translation: "ability.recondite.ice_shock"}
 
 ## Snowgrave
-#execute if predicate recondite:item/spell/ice/snowgrave run \
+execute if predicate recondite:item/spell/ice/snowgrave run \
 function recondite:item/spellbook/message/switch {color:"white", translation: "ability.recondite.snowgrave"}

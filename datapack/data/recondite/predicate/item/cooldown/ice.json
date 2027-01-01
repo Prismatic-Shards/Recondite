@@ -29,7 +29,7 @@
             "terms": [
               {
                 "type": "minecraft:any_of",
-                "terms": "recondite:item/spell/check/ice/icicle"
+                "terms": "recondite:item/spell/check/ice/frostbite"
               },
               {
                 "type": "minecraft:int_value_check",
@@ -43,7 +43,7 @@
             "terms": [
               {
                 "type": "minecraft:any_of",
-                "terms": "recondite:item/spell/check/ice/icicle"
+                "terms": "recondite:item/spell/check/ice/ice_shock"
               },
               {
                 "type": "minecraft:int_value_check",

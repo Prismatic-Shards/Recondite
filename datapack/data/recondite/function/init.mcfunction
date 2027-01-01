@@ -42,18 +42,27 @@ scoreboard objectives add recondite.ability.icicle.cooldown dummy
 scoreboard objectives add recondite.ability.icicle.projectile dummy
 scoreboard objectives add recondite.ability.icicle.user dummy
 scoreboard objectives add recondite.ability.icicle.time dummy
+scoreboard objectives add recondite.ability.icicle.damage dummy
+scoreboard objectives add recondite.ability.icicle.ring_damage dummy
 
 scoreboard objectives add recondite.ability.snowgrave.cooldown dummy
+scoreboard objectives add recondite.ability.snowgrave.time dummy
+scoreboard objectives add recondite.ability.snowgrave.sound.result dummy
 scoreboard objectives add recondite.ability.snowgrave.user dummy
+scoreboard objectives add recondite.ability.snowgrave.user.result dummy
 scoreboard objectives add recondite.ability.snowgrave.victim dummy
+scoreboard objectives add recondite.ability.snowgrave.victim.result dummy
+scoreboard objectives add recondite.ability.snowgrave.victim.result.2 dummy
 scoreboard objectives add recondite.ability.snowgrave.health health
 scoreboard objectives add recondite.ability.snowgrave.health.vicitm dummy
 
 scoreboard objectives add recondite.ability.frostbite.cooldown dummy
-
-scoreboard objectives add recondite.ability.freezing.victim dummy
+scoreboard objectives add recondite.ability.frostbite.damage dummy
+scoreboard objectives add recondite.ability.frostbite.ring_damage dummy
 
 scoreboard objectives add recondite.ability.ice_shock.cooldown dummy
+scoreboard objectives add recondite.ability.ice_shock.damage dummy
+scoreboard objectives add recondite.ability.ice_shock.ring_damage dummy
 
 # Ender Elemental Spellbook Abilities
 scoreboard objectives add recondite.ability.magic_missile.cooldown dummy
@@ -133,6 +142,8 @@ scoreboard objectives add recondite.config.icicle.1.cooldown dummy
 scoreboard objectives add recondite.config.frostbite.1.cooldown dummy
 
 scoreboard objectives add recondite.config.ice_shock.1.cooldown dummy
+
+scoreboard objectives add recondite.config.snowgrave.1.cooldown dummy
 
 
 ## Lightning Elemental Spellbook

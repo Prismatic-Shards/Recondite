@@ -1,6 +1,9 @@
-tag @s add recondite.snowgrave.first.user
+tag @s add recondite.snowgrave.victim.check
 
-execute at @s positioned ^ ^ ^4 anchored eyes as @e[distance=..4,tag=!recondite.snowgrave.first.user,tag=!recondite.ability.snowgrave.victim,limit=1,sort=nearest,type=!marker,type=!armor_stand,type=!item] run execute store result score @s recondite.ability.snowgrave.health.vicitm run data get entity @s Health
-execute at @s positioned ^ ^ ^4 anchored eyes unless entity @e[distance=..4,tag=!recondite.snowgrave.first.user,tag=!recondite.ability.snowgrave.victim,limit=1,sort=nearest,type=!marker,type=!armor_stand,type=!item,scores={recondite.ability.snowgrave.health.vicitm=5..}] run title @s actionbar [{"fallback":"No target...","translate":"message.recondite.snowgrave.no_target"}," "]
-execute at @s positioned ^ ^ ^4 anchored eyes unless entity @e[distance=..4,tag=!recondite.snowgrave.first.user,tag=!recondite.ability.snowgrave.victim,limit=1,sort=nearest,type=!marker,type=!armor_stand,type=!item,scores={recondite.ability.snowgrave.health.vicitm=5..}] run return fail
-execute at @s positioned ^ ^ ^4 anchored eyes if entity @e[distance=..4,tag=!recondite.snowgrave.first.user,tag=!recondite.ability.snowgrave.victim,limit=1,sort=nearest,type=!marker,type=!armor_stand,type=!item,scores={recondite.ability.snowgrave.health.vicitm=5..}] run function recondite:item/spellbook/ice/abilities/snowgrave/snowgrave
+execute store result score @s recondite.ability.snowgrave.health.vicitm run data get entity @s Health
+
+execute unless entity @s[scores={recondite.ability.snowgrave.health.vicitm=5..}] run title @s actionbar [{"fallback":"No target...","translate":"message.recondite.snowgrave.no_target"}," "]
+
+execute unless entity @s[scores={recondite.ability.snowgrave.health.vicitm=5..}] run return fail
+
+execute if entity @s[scores={recondite.ability.snowgrave.health.vicitm=5..}] run function recondite:item/spellbook/ice/abilities/snowgrave/snowgrave

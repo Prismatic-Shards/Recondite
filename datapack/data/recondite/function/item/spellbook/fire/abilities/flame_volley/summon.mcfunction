@@ -1,6 +1,6 @@
 scoreboard players add @s recondite.ability.flame_volley.user 1
 
-execute store result score @s recondite.ability.flame_volley.result run compute default integer recondite:flame_volley_mod
+execute store result score @s recondite.ability.flame_volley.result run compute default integer recondite:abilities/fire/flame_volley/summon_fireballs
 
 execute if score @s recondite.ability.flame_volley.user < @s recondite.ability.flame_volley.time \
 if score @s recondite.ability.flame_volley.result matches 0 \

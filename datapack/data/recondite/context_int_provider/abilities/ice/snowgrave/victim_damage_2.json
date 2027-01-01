@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:mod",
+  "left": {
+    "type": "minecraft:score",
+    "target": {
+      "type": "minecraft:fixed",
+      "name": "@s"
+    },
+    "score": "recondite.ability.snowgrave.victim"
+  },
+  "right": 40
+}
